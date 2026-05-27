@@ -21,6 +21,6 @@
   },
   "homepage": "https://github.com/mgmoser1/constructor-word-guess#readme",
   "dependencies": {
-    "inquirer": "^6.3.1"
+    "inquirer": "^14.0.0"
   }
 }
